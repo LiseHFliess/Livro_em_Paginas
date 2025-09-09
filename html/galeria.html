@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folha 1</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+
+
+
+  <style>/* Gallery-specific styles */
+    .photo-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 37px;
+        margin-top: 2em;
+    }
+    
+    .gallery-item {
+        background-color: #eee;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        overflow: hidden;
+        transition: transform 0.3s ease-in-out;
+    }
+    
+    .gallery-item:hover {
+        transform: scale(1.05);
+    }
+    
+    .gallery-item img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 6px;
+    }
+    
+    .gallery-item figcaption {
+        margin-top: 10px;
+        font-style: italic;
+        color: #555;
+        font-size: 0.9em;
+    }
+    
+    /* Adjustments for the article heading and paragraph */
+    article h2 {
+        text-align: center;
+        font-size: 2.5em;
+        color: #333;
+        margin-bottom: 0.5em;
+    }
+    
+    article p {
+        text-align: center;
+        text-indent: 0;
+    }</style>
+</head>
+
+<body>
+    <nav class="menu">
+        <ul>
+            <li><a href="../index.html">CAPA</a></li>
+            <li><a href="../html/sumario.html">SUMÁRIO</a></li>
+            <li><a href="../html/galeria.html">GALERIA</a></li>
+            <li><a href="../html/autora.html">AUTORA</a></li>
+        </ul>
+    </nav>
+
+    <article>
+        <h2>Galeria de Fotos</h2>
+        <p>Bem-vindo à nossa galeria! Explore uma coleção de momentos e paisagens.</p>
+
+        <section class="photo-gallery">
+            <figure class="gallery-item">
+                <img src="https://picsum.photos/600/400" alt="Descrição da foto 1" />
+                <figcaption>Legenda da Foto 1</figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="https://picsum.photos/600/400?random=2" alt="Descrição da foto 2" />
+                <figcaption>Legenda da Foto 2</figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="https://picsum.photos/600/400?random=3" alt="Descrição da foto 3" />
+                <figcaption>Legenda da Foto 3</figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="https://picsum.photos/600/400?random=4" alt="Descrição da foto 4" />
+                <figcaption>Legenda da Foto 4</figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="https://picsum.photos/600/400?random=5" alt="Descrição da foto 5" />
+                <figcaption>Legenda da Foto 5</figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="https://picsum.photos/600/400?random=6" alt="Descrição da foto 6" />
+                <figcaption>Legenda da Foto 6</figcaption>
+            </figure>
+        </section>
+    </article>
+</body>
+</html>
